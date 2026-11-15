@@ -125,6 +125,19 @@ fetching. `site/` is the live document and the complete Pages artifact.
 - Handwritten CSS only: no preprocessor, no utility framework, no generated
   stylesheet. Prefer the existing tokens over new colors or sizes.
 
+## Commit Messages
+
+- Format: `<type>: <short imperative subject>`. No scope or trailing period. If
+  change is large/complex enough, add a short description.
+- Lowercase type and opening verb; preserve proper noun/acronyms
+- Types:
+  - `docs`: documentation, repository guidelines, and page and meta content changes.
+  - `refactor`: code or markup restructuring without changing content or behavior.
+  - `feat`: new user-facing functionality.
+  - `fix`: corrections to broken behavior.
+  - `perf`: performance improvements.
+  - `chore`: repository maintenance, tooling, or asset upkeep.
+
 ## Key Files
 
 |File|Role|
