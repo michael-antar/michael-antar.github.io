@@ -1,10 +1,3 @@
-/* ==========================================================================
-   Michael Antar — static portfolio stylesheet
-
-   No build step, no runtime JavaScript, no web fonts. Colors come from six
-   semantic tokens that follow the operating system color scheme.
-   ========================================================================== */
-
 :root {
     --background: #fafafa;
     --foreground: #18181b;
@@ -553,24 +546,33 @@ main {
     }
 }
 
-.section:target {
-    outline: 1px solid var(--accent);
-    outline-offset: 0.5rem;
+@media (prefers-reduced-motion: reduce) {
+    .section:target {
+        outline: 1px solid var(--accent);
+        outline-offset: 0.5rem;
+    }
+}
+
+@property --section-target-tint {
+    syntax: "<color>";
+    inherits: false;
+    initial-value: transparent;
 }
 
 @keyframes section-target-fade {
-    0%,
-    60% {
-        outline-color: var(--accent);
-    }
-
-    100% {
-        outline-color: transparent;
+    from {
+        --section-target-tint: color-mix(in srgb, var(--accent) 14%, transparent);
     }
 }
 
 @media (prefers-reduced-motion: no-preference) {
     .section:target {
-        animation: section-target-fade 2s ease-out forwards;
+        background-image: radial-gradient(
+            ellipse 50% 100% at top center,
+            var(--section-target-tint, transparent),
+            40%,
+            transparent
+        );
+        animation: section-target-fade 2s ease-out;
     }
 }
