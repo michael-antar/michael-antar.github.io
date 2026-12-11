@@ -241,34 +241,27 @@
           </div>
 
           <div class="project-details">
-            <h3>Orderly - Elo Rating App</h3>
+            <h3>Orderly — Personal Ranking App</h3>
             <p class="project-description">
-              I built this app to solve the problem of ranking items in a list subjectively. Using the
-              <a href="https://en.wikipedia.org/wiki/Elo_rating_system" target="_blank" rel="noopener noreferrer">
-                Elo rating system</a>, users can easily compare two items at a time to generate a dynamically updated,
-              ranked list.
+              Orderly uses
+              <a href="https://en.wikipedia.org/wiki/Glicko_rating_system" target="_blank" rel="noopener noreferrer">
+                Glicko-1</a> to turn head-to-head comparisons into personal rankings.
+            </p>
+            <p class="project-description">
+              I deploy it to a self-hosted k3s cluster with Flux. I'm migrating from Supabase to a Go backend and
+              self-hosted PostgreSQL.
             </p>
 
-            <ul class="bullets">
-              <li>Dynamic Elo rating calculation</li>
-              <li>User authentication and data persistence</li>
-              <li>Robust sorting and filtering with custom tags</li>
-              <li>Responsive design for mobile and desktop</li>
-            </ul>
-
             <ul class="tech-list" role="list">
-              <li>React</li>
-              <li>TypeScript</li>
-              <li>Supabase</li>
-              <li>Tailwind CSS</li>
+              <li>Flux</li>
+              <li>k3s</li>
+              <li>Go</li>
               <li>PostgreSQL</li>
-              <li>shadcn</li>
-              <li>Vite</li>
-              <li>Vercel</li>
+              <li>React</li>
             </ul>
 
             <div class="project-links">
-              <a href="https://orderly-rank.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="https://orderly.foo/" target="_blank" rel="noopener noreferrer">Live Demo</a>
               <a href="https://github.com/michael-antar/orderly" target="_blank" rel="noopener noreferrer">View Code</a>
             </div>
           </div>
